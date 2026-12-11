@@ -1,0 +1,10 @@
+{
+  "global": {
+    "ctrl-shift-y": {
+      "command": "mod.open",
+      "args": {
+        "name": "scrollback"
+      }
+    }
+  }
+}
