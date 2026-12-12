@@ -4,11 +4,11 @@ Choose one window or add just the part you need. The previews show demo projects
 
 | Entry | What it does | Start here |
 | --- | --- | --- |
-| [Supervisor](supervisor/RECIPE.md) | Work beside the live output of a child terminal. See agents by project and spot blocked work. | Add the layout and its eight mods, then switch to Supervisor. |
+| [Supervisor](supervisor/RECIPE.md) | Work beside the live output of a child terminal. See agents by project and spot blocked work. | Add the layout and its eight mods. Optionally bind keys to skip unavailable machines. |
 | [Full History](full-history/RECIPE.md) | Search and copy earlier terminal output kept by Herdr Core. | Add one mod and merge the shortcut. |
 | [Worker Watch](worker-watch/RECIPE.md) | Pin a worker next to your own panes and remember the choice in each space. | Add one mod and the two blocks in its recipe. |
 
-[Supervisor](supervisor/) already includes both standalone mods. Use one copy of each. The files come from [herdr-nagne-custom](https://github.com/nagne-labs/herdr-nagne-custom/tree/v0.7.1). The optional worker launcher, provider templates, session hooks and installer live in that repository.
+[Supervisor](supervisor/) already includes both standalone mods. Use one copy of each. The files come from [herdr-nagne-custom](https://github.com/nagne-labs/herdr-nagne-custom/tree/v0.8.0). The optional worker launcher, provider templates, session hooks and installer live in that repository.
 
 ## Install alongside your own setup
 
